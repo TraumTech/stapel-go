@@ -1,3 +1,5 @@
+github.com/TraumTech/stapel-go/observability v0.4.0 h1:Aagl0x/wzc4/Xlo4G9UmPjPSurMc79k/uE/ad08m3bA=
+github.com/TraumTech/stapel-go/observability v0.4.0/go.mod h1:SIHAhp2nGfpvOmLr2Hen9o+XF3I+SNbADHU+VmBuWFE=
 github.com/coreos/go-systemd/v22 v22.5.0/go.mod h1:Y58oyj3AT4RCenI/lSvhwexgC+NSVTIJ3seZv2GcEnc=
 github.com/creack/pty v1.1.9/go.mod h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc h1:U9qPSI2PIWSS1VwoXQT9A3Wy9MM3WgvqSxFWenqJduM=

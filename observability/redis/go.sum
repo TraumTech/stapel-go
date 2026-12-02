@@ -1,3 +1,5 @@
+github.com/TraumTech/stapel-go/observability v0.4.0 h1:Aagl0x/wzc4/Xlo4G9UmPjPSurMc79k/uE/ad08m3bA=
+github.com/TraumTech/stapel-go/observability v0.4.0/go.mod h1:SIHAhp2nGfpvOmLr2Hen9o+XF3I+SNbADHU+VmBuWFE=
 github.com/bsm/ginkgo/v2 v2.12.0 h1:Ny8MWAHyOepLGlLKYmXG4IEkioBysk6GpaRTLC8zwWs=
 github.com/bsm/ginkgo/v2 v2.12.0/go.mod h1:SwYbGRRDovPVboqFv0tPTcG1sN61LM1Z4ARdbAV9g4c=
 github.com/bsm/gomega v1.27.10 h1:yeMWxP2pV2fG3FgAODIY8EiRE3dy0aeFYt4l7wh6yKA=
