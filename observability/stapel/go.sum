@@ -1,3 +1,15 @@
+github.com/TraumTech/stapel-go v0.4.0 h1:1QbFeijsc3IkypXPWGypMNlVNCfT9F4CuDFo0ABirxA=
+github.com/TraumTech/stapel-go v0.4.0/go.mod h1:BaUxZmpdIhz0MoR2VYY+7lTiuiBIdc/dwSSyjZVk82Y=
+github.com/TraumTech/stapel-go/observability v0.4.0 h1:Aagl0x/wzc4/Xlo4G9UmPjPSurMc79k/uE/ad08m3bA=
+github.com/TraumTech/stapel-go/observability v0.4.0/go.mod h1:SIHAhp2nGfpvOmLr2Hen9o+XF3I+SNbADHU+VmBuWFE=
+github.com/TraumTech/stapel-go/observability/otel v0.4.0 h1:kPFHqfNdQkawIJ1NDYcQSqp5Oc1h7TYy+7w0hoH4FGA=
+github.com/TraumTech/stapel-go/observability/otel v0.4.0/go.mod h1:a/CU+4G/OQyUXk+KabW6c50aUbJfKl0ogAkTi5E+U8s=
+github.com/TraumTech/stapel-go/observability/prometheus v0.4.0 h1:JgEUwWVgwytdWUDWqWIKMAGRvpP4sDFJBwnaDU8WofQ=
+github.com/TraumTech/stapel-go/observability/prometheus v0.4.0/go.mod h1:QJ+ycWIadmGLMB0huyVH1HK4B+xhq2PgG2Q5kpLq+P8=
+github.com/TraumTech/stapel-go/observability/sentry v0.4.0 h1:LE3ZU0BGa1E/naCEjLjXXWF30kDpE+O7xxU8rtrRIQ8=
+github.com/TraumTech/stapel-go/observability/sentry v0.4.0/go.mod h1:4q5XtWWzY24bsL8SgwtBjCZX34X+Ywsyveu4gI0VXZE=
+github.com/TraumTech/stapel-go/observability/zerolog v0.4.0 h1:WMxgohzPcAVFaeGfMSIrCW/d5yVmC081/xhcPwIJnkE=
+github.com/TraumTech/stapel-go/observability/zerolog v0.4.0/go.mod h1:SfFfXfmqprJF6OlD6oR9EXjV//GyRWW+wzc6RT5hD7M=
 github.com/VictoriaMetrics/metrics v1.44.0 h1:Fr8yqQSV+ZfYaDD/anqk1E8e9YPgfleSleJmAI0M0Tw=
 github.com/VictoriaMetrics/metrics v1.44.0/go.mod h1:xDM82ULLYCYdFRgQ2JBxi8Uf1+8En1So9YUwlGTOqTc=
 github.com/beorn7/perks v1.0.1 h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=
