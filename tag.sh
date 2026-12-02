@@ -1,8 +1,8 @@
 #!/bin/bash
 set -euo pipefail
 
-MODULE="${1:?Usage: ./tag.sh <module> <version>  (e.g. ./tag.sh sdk/observabilityredis v0.1.1)}"
-VERSION="${2:?Usage: ./tag.sh <module> <version>  (e.g. ./tag.sh sdk/observabilityredis v0.1.1)}"
+MODULE="${1:?Usage: ./tag.sh <module> <version>  (e.g. ./tag.sh observability/redis v0.1.1)}"
+VERSION="${2:?Usage: ./tag.sh <module> <version>  (e.g. ./tag.sh observability/redis v0.1.1)}"
 
 if [ "$MODULE" = "." ]; then
   TAG="${VERSION}"

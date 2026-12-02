@@ -4,18 +4,34 @@ toolchain go1.24.13
 
 use (
 	.
-	./sdk/observabilitydefault
-	./sdk/observabilityfranzgo
-	./sdk/observabilitygrpc
-	./sdk/observabilityhttp
-	./sdk/observabilitykafkago
-	./sdk/observabilitymongo
-	./sdk/observabilitymongov2
-	./sdk/observabilityotel
-	./sdk/observabilitypgx
-	./sdk/observabilityprometheus
-	./sdk/observabilityredis
-	./sdk/observabilityriver
-	./sdk/observabilitysentry
-	./sdk/observabilityzerolog
+	./grpc
+	./observability
+	./observability/franzgo
+	./observability/grpc
+	./observability/http
+	./observability/kafkago
+	./observability/mongo
+	./observability/mongov2
+	./observability/otel
+	./observability/pgx
+	./observability/prometheus
+	./observability/redis
+	./observability/river
+	./observability/sentry
+	./observability/stapel
+	./observability/zerolog
+	./postgres
+)
+
+// До первого релиза под новым путём модуля версии v0.4.0 ещё нет в сети:
+// replace не даёт go ходить за go.mod несуществующего тега.
+replace (
+	github.com/TraumTech/stapel-go v0.4.0 => ./
+	github.com/TraumTech/stapel-go/observability v0.4.0 => ./observability
+	github.com/TraumTech/stapel-go/observability/grpc v0.4.0 => ./observability/grpc
+	github.com/TraumTech/stapel-go/observability/otel v0.4.0 => ./observability/otel
+	github.com/TraumTech/stapel-go/observability/pgx v0.4.0 => ./observability/pgx
+	github.com/TraumTech/stapel-go/observability/prometheus v0.4.0 => ./observability/prometheus
+	github.com/TraumTech/stapel-go/observability/sentry v0.4.0 => ./observability/sentry
+	github.com/TraumTech/stapel-go/observability/zerolog v0.4.0 => ./observability/zerolog
 )

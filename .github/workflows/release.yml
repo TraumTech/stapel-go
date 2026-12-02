@@ -3,7 +3,7 @@ name: release
 # Догоняет многомодульный релиз при публикации GitHub Release.
 # Тег корня (vX.Y.Z) создаёт сам релиз — workflow выполняет фазы 2-4
 # release.sh (фаза 1 идемпотентна и пропускается, раз тег уже есть):
-# обновляет go.mod во всех SDK, коммитит в main и проставляет per-module теги.
+# обновляет go.mod во всех модулях, коммитит в main и проставляет per-module теги.
 on:
   release:
     types: [published]
@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   release:
-    # Только корневые version-теги vX.Y.Z — не per-module подтеги sdk/<name>/vX.Y.Z,
+    # Только корневые version-теги vX.Y.Z — не подтеги модулей observability/<name>/vX.Y.Z,
     # которые workflow создаёт сам (их публикация не должна перезапускать релиз).
     if: startsWith(github.event.release.tag_name, 'v')
     runs-on: ubuntu-latest
