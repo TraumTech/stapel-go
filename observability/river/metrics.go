@@ -37,11 +37,11 @@ type insertMetrics struct {
 func newInsertMetrics(metrics observability.Metrics) *insertMetrics {
 	return &insertMetrics{
 		jobs: metrics.Counter("river_insert_jobs_total",
-			observability.WithHelp("Количество вставленных в River задач"),
+			observability.WithHelp("Number of jobs inserted into River"),
 			observability.WithLabels("kind", "queue", "status"),
 		),
 		duration: metrics.Histogram("river_insert_duration_seconds",
-			observability.WithHelp("Длительность вставки батча задач в River в секундах"),
+			observability.WithHelp("Duration of inserting a batch of jobs into River in seconds"),
 			observability.WithLabels("status"),
 			observability.WithBuckets(defaultBuckets),
 		),
@@ -75,11 +75,11 @@ func newWorkMetrics(metrics observability.Metrics) *workMetrics {
 	labels := observability.WithLabels("kind", "queue", "status")
 	return &workMetrics{
 		jobs: metrics.Counter("river_work_jobs_total",
-			observability.WithHelp("Количество обработанных River задач"),
+			observability.WithHelp("Number of jobs processed by River"),
 			labels,
 		),
 		duration: metrics.Histogram("river_work_duration_seconds",
-			observability.WithHelp("Длительность обработки задачи River в секундах"),
+			observability.WithHelp("Duration of processing a River job in seconds"),
 			labels,
 			observability.WithBuckets(defaultBuckets),
 		),

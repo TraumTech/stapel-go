@@ -61,7 +61,7 @@ type MissingVariableError struct {
 }
 
 func (e *MissingVariableError) Error() string {
-	return fmt.Sprintf("stapel: переменная %s не задана", e.Name)
+	return fmt.Sprintf("stapel: variable %s is not set", e.Name)
 }
 
 // Lookup возвращает значение переменной или MissingVariableError.

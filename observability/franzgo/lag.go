@@ -62,7 +62,7 @@ func newLagReporter(obs observability.Observer, admin lagAdmin, group string, op
 		interval: o.lagInterval,
 		logger:   obs,
 		lag: obs.Gauge("kafka_consumer_lag",
-			observability.WithHelp("Отставание consumer-группы (число несчитанных записей) по топик-партициям"),
+			observability.WithHelp("Consumer group lag (number of unread records) by topic partition"),
 			observability.WithLabels("group", "topic", "partition"),
 		),
 		seen: make(map[lagKey]struct{}),

@@ -40,7 +40,7 @@ const (
 )
 
 // ErrServiceNameRequired — имя сервиса не задано ни платформой, ни опцией.
-var ErrServiceNameRequired = errors.New("stapelobservability: имя сервиса не задано: вне платформы передайте WithServiceName (в поде его кладёт STAPEL_SERVICE)")
+var ErrServiceNameRequired = errors.New("stapelobservability: service name is not set: outside the platform pass WithServiceName (in a pod it comes from STAPEL_SERVICE)")
 
 // Option конфигурирует создание Observer.
 type Option func(*options)

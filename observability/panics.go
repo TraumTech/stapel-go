@@ -27,7 +27,7 @@ const (
 // регистрацию на общем registerer, а тип контроллера различается лейблом controller.
 func NewControllerPanicsCounter(m Metrics) Counter {
 	return m.Counter(ControllerPanicsMetric,
-		WithHelp("Количество паник, перехваченных recovery в контроллерах (HTTP/gRPC-обработчики, Kafka-консьюмеры)"),
+		WithHelp("Number of panics caught by recovery in controllers (HTTP/gRPC handlers, Kafka consumers)"),
 		WithLabels(LabelController, LabelMethod),
 	)
 }
