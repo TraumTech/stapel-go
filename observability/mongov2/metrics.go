@@ -21,11 +21,11 @@ func newMetricsCollector(metrics observability.Metrics) *metricsCollector {
 
 	return &metricsCollector{
 		requests: metrics.Counter("mongodb_commands_total",
-			observability.WithHelp("Количество MongoDB команд"),
+			observability.WithHelp("Number of MongoDB commands"),
 			labels,
 		),
 		duration: metrics.Histogram("mongodb_command_duration_seconds",
-			observability.WithHelp("Длительность MongoDB команд в секундах"),
+			observability.WithHelp("Duration of MongoDB commands in seconds"),
 			labels,
 			observability.WithBuckets(defaultBuckets),
 		),

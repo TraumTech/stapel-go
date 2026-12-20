@@ -21,11 +21,11 @@ func NewMetricsMiddleware(metrics observability.Metrics) *MetricsMiddleware {
 	labels := observability.WithLabels("method", "path", "status_code")
 	return &MetricsMiddleware{
 		serverRequests: metrics.Counter("http_server_requests_total",
-			observability.WithHelp("Общее количество HTTP серверных запросов"),
+			observability.WithHelp("Total number of HTTP server requests"),
 			labels,
 		),
 		serverDuration: metrics.Histogram("http_server_request_duration_seconds",
-			observability.WithHelp("Длительность обработки HTTP серверных запросов в секундах"),
+			observability.WithHelp("Duration of handling HTTP server requests in seconds"),
 			labels,
 			observability.WithBuckets(defaultBuckets),
 		),

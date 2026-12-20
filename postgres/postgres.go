@@ -57,17 +57,17 @@ func NewPool(ctx context.Context, obs observability.Observer, opts ...Option) (*
 	}
 	config, err := pgxpool.ParseConfig(url)
 	if err != nil {
-		return nil, fmt.Errorf("stapelpostgres: разбор адреса базы: %w", err)
+		return nil, fmt.Errorf("stapelpostgres: parsing the database address: %w", err)
 	}
 	config.ConnConfig.Tracer = observabilitypgx.NewTracer(obs)
 
 	pool, err := pgxpool.NewWithConfig(ctx, config)
 	if err != nil {
-		return nil, fmt.Errorf("stapelpostgres: создание пула: %w", err)
+		return nil, fmt.Errorf("stapelpostgres: creating the pool: %w", err)
 	}
 	if err := pool.Ping(ctx); err != nil {
 		pool.Close()
-		return nil, fmt.Errorf("stapelpostgres: проверка соединения: %w", err)
+		return nil, fmt.Errorf("stapelpostgres: checking the connection: %w", err)
 	}
 
 	reporter := observabilitypgx.NewPoolStatsReporter(pool, obs)

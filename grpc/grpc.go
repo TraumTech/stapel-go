@@ -75,7 +75,7 @@ func NewClient(obs observability.Observer, service string, opts ...ClientOption)
 	}
 	conn, err := grpc.NewClient(target, append(dial, o.dial...)...)
 	if err != nil {
-		return nil, fmt.Errorf("stapelgrpc: клиент к %s: %w", service, err)
+		return nil, fmt.Errorf("stapelgrpc: client to %s: %w", service, err)
 	}
 	return conn, nil
 }
@@ -96,7 +96,7 @@ func (o *clientOptions) resolveTarget(service string) (string, error) {
 func targetFromURL(variable, raw string) (string, error) {
 	u, err := url.Parse(raw)
 	if err != nil || u.Host == "" {
-		return "", fmt.Errorf("stapelgrpc: %s=%q — ожидается адрес вида http://хост:порт", variable, raw)
+		return "", fmt.Errorf("stapelgrpc: %s=%q — expected an address of the form http://host:port", variable, raw)
 	}
 	return u.Host, nil
 }

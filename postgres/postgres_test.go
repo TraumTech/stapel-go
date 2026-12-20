@@ -116,7 +116,7 @@ func TestNewPool_InvalidURL(t *testing.T) {
 
 	_, err := NewPool(context.Background(), obs, WithURL("postgres://user@host:notaport/db"))
 
-	require.ErrorContains(t, err, "разбор адреса базы")
+	require.ErrorContains(t, err, "parsing the database address")
 }
 
 func TestNewPool_UnreachableDatabase(t *testing.T) {
@@ -126,7 +126,7 @@ func TestNewPool_UnreachableDatabase(t *testing.T) {
 
 	_, err := NewPool(ctx, obs, WithURL("postgres://user@127.0.0.1:1/db?connect_timeout=1"))
 
-	require.ErrorContains(t, err, "проверка соединения")
+	require.ErrorContains(t, err, "checking the connection")
 }
 
 func TestNewPool_ConnectsAndObserves(t *testing.T) {
